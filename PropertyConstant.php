@@ -1,7 +1,7 @@
 <?php
 
 namespace Pbo\Marketplace;
-class Produk {
+trait Produk {
      
     //Property
     private string $kode; 
